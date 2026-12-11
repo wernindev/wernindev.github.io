@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WERNIN</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--mut:#6e6e73;--line:#e5e5ea;--acc:#c00;--card:#f5f5f7}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f10;--fg:#f2f2f2;--mut:#a1a1a6;--line:#2c2c2e;--acc:#ff4d4d;--card:#1c1c1e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px}
+.brand{font-weight:700;letter-spacing:.08em;color:var(--fg);text-decoration:none}
+.langs a{color:var(--mut);text-decoration:none;margin-left:12px;font-size:14px}
+.langs a.on{color:var(--fg);font-weight:600}
+h1{font-size:28px;line-height:1.25;margin:0 0 6px}
+h2{font-size:19px;margin:30px 0 8px}
+.meta{color:var(--mut);font-size:14px;margin:0 0 20px}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:4px 0}
+.card{background:var(--card);border-radius:14px;padding:18px 20px;margin:18px 0}
+.card h2{margin-top:0}
+.links a{margin-right:16px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:14px;color:var(--mut);font-size:14px}
+footer a{color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="./">WERNIN</a><nav class="langs"><a href="#tr" data-l="tr">Türkçe</a><a href="#en" data-l="en">English</a></nav></header>
+<section lang="tr" id="tr">
+
+<h1>WERNIN</h1>
+<p class="meta">Mobil uygulamalar</p>
+<div class="card">
+<h2>VideoGate</h2>
+<p>Videoları müzik gibi dinleyin: uygulamadan çıksanız ya da ekranı kilitleseniz bile ses devam eder. Uyku zamanlayıcı, döngü ve otomatik geçiş.</p>
+<p class="links"><a href="videogate/support.html#tr">Destek</a><a href="videogate/privacy.html#tr">Gizlilik Politikası</a><a href="videogate/terms.html#tr">Kullanım Koşulları</a></p>
+</div>
+
+</section>
+<section lang="en" id="en">
+
+<h1>WERNIN</h1>
+<p class="meta">Mobile apps</p>
+<div class="card">
+<h2>VideoGate</h2>
+<p>Listen to videos like music: the sound keeps playing when you leave the app or lock your screen. Sleep timer, loop and auto-play next.</p>
+<p class="links"><a href="videogate/support.html#en">Support</a><a href="videogate/privacy.html#en">Privacy Policy</a><a href="videogate/terms.html#en">Terms of Use</a></p>
+</div>
+
+</section>
+<footer>© 2026 WERNIN · <a href="mailto:bistneq@gmail.com">bistneq@gmail.com</a></footer>
+</div>
+<script>
+(function(){var s=document.querySelectorAll('section[lang]');if(!s.length)return;
+function show(l){for(var i=0;i<s.length;i++)s[i].hidden=s[i].lang!==l;
+var a=document.querySelectorAll('.langs a');for(var j=0;j<a.length;j++)a[j].className=a[j].getAttribute('data-l')===l?'on':'';
+document.documentElement.lang=l;}
+var h=location.hash.replace('#','');var l=(h==='tr'||h==='en')?h:((navigator.language||'en').toLowerCase().indexOf('tr')===0?'tr':'en');
+show(l);window.addEventListener('hashchange',function(){var x=location.hash.replace('#','');if(x==='tr'||x==='en')show(x);});})();
+</script>
+</body>
+</html>
